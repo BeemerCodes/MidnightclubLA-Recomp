@@ -7,6 +7,7 @@
 [![Taxa de Quadros](https://img.shields.io/badge/Taxa_de_Quadros-60_FPS_%7C_Desbloqueado-2ea44f?style=flat-square)](#opções-e-recursos)
 [![Resolução](https://img.shields.io/badge/Resolução-1080p_%7C_1440p_%7C_4K-blue?style=flat-square)](#opções-e-recursos)
 [![Tradução](https://img.shields.io/badge/Idioma-Português_(PT--BR)-green?style=flat-square)](#opções-e-recursos)
+[![Listado no PlayPorted]( https://playported.com/badge.svg)](https://playported.com/ports/3462-midnight-club-los-angeles/ ) 
 
 <br />
 
